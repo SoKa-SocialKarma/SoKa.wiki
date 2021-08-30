@@ -10,4 +10,5 @@
 |DELETE|Users|DESTROY|/users|
 |PUT|Users|UPDATE|/users/user:id|
 |POST|Find|CREATE|/users/user:id/looking4|
-|GET|Find|CREATE|/users/user:id_&location?|
+|GET|Find|SHOW|/users/user:id_&location?|
+|GET|Find|SHOW|users/user:id/karma|
