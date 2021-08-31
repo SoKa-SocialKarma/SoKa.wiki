@@ -1,5 +1,7 @@
 # PSQL Database Schema
 
+----
+
 <div align="center" id="users">
 
 ## users
@@ -38,6 +40,7 @@
 |pairable|BOOLEAN|not null|
 
 </div>
+
 ----
 
 <div align="center" id="users">
@@ -50,7 +53,9 @@
 |image|TEXT|not null|
 
 </div>
+
 ----
+
 
 <div align="center" id="users">
 
@@ -66,7 +71,9 @@
 |covid-safe|BOOLEAN|not null|
 
 </div>
+
 ----
+
 
 <div align="center" id="users">
 
