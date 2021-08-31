@@ -17,6 +17,7 @@ What we do:
 
 Notes:
 Evidence that over reliance on a partner is a problem, How other apps contribute to over reliance, how our app combats it
+How do we differ in general?
 
 
 
