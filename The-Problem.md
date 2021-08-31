@@ -1,6 +1,8 @@
 # Detailing the Problem to Fix
 
-Problem: People lose sight of their fitness goals because they lack motivation + accountability. Finding an accountability partner can help!
+Two common reasons as to why people lose sight of their fitness goals are lack motivation and accountability. 
+
+Finding an accountability partner can help!
 
 Having an accountability partner:
 
