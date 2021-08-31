@@ -10,6 +10,8 @@ Notes:
 1. Finding a reliable fitness partner is difficult because of difference in availability 
 
 
+Evidence that over reliance on a partner is a problem, How other apps contribute to over reliance, how our app combats it
+
 
 
 Finding a reliable fitness partner has always been a hassle. Individuals fail to reach their fitness goals due to lack of time and accountability!
