@@ -12,7 +12,9 @@
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |karma|INT|default 0|
+|badges|BOOLEAN|not null|
 
+<sup>pw_hsp</sup> Password Hashed with salt and pepper.
 
 ## activities
 |Column Name|Datatype|Constrains|
@@ -24,16 +26,38 @@
 |pair_friendly|BOOLEAN|not null|
 
 
-## karma_badges
+## badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |id|SERIAL ID|unique|
-|points|INT|not null default 0|
 |name|TEXT|not null|
 |image|TEXT|not null|
 
 
+## meetings_record
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|id|SERIAL ID|not null|
+|date|DATE|not null|
+|time|TIMETZ|not null|
+|location|TEXT|not null|
+|p1_id|INT|not null|
+|p2_id|INT|not null|
+|covid-safe|BOOLEAN|not null|
 
+##person_badges
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|person_id|INT|not null|
+|badges|JSON|not null|
+
+##chats_record
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|id|SERIAL ID|not null|
+|p1_id|INT|not null|
+|p2_id|INT|not null|
+|start_time|TIMESTAMPTZ|not null|
 
 
 
