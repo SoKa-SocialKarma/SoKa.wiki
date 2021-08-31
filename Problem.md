@@ -7,8 +7,8 @@ Benefits:
 2. prevent injury
 3. Fun
 
-Downside of working with someone:
-1. over reliable
+Downside:
+1. over reliability
 
 What we do:
 
