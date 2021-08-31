@@ -14,7 +14,7 @@
 |`/users/:id/karma`|<sub>GET</sub>|<kbd>/users/:id/karma</kbd>|
 |`/users/:id/feed`|<sub>GET</sub>|<kbd>/users/:id/feed</kbd>|
 ||||
-|/`users/:id/goodbye`|<sub>DELETE</sub>|<kbd>/users</kbd>|
+|`/users/:id/goodbye`|<sub>DELETE</sub>|<kbd>/users</kbd>|
 |`/users/:id/edit`|<sub>PUT</sub>|<kbd>/users/:id</kbd>|
 
 
