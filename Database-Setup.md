@@ -99,6 +99,8 @@
 |p1_id|INT|not null|
 |p2_id|INT|not null|
 |start_time|TIMESTAMPTZ|not null|
+|end_time|TIMESTAMPZ|not null|
+|convo_encrypted|JSON|not null|
 
 </div>
 
