@@ -10,7 +10,7 @@
 |lastname|TEXT|not null|
 |email|VARCHAR(100)|unique|
 |username|VARCHAR(16)|not null|
-|pw_hsp|VARCHAR(16)|not null|
+|pw_hsp|VARCHAR(128)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |karma|INT2|default 0|
