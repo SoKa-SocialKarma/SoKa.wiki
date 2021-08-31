@@ -54,13 +54,13 @@
 |p2_id|INT|not null|
 |covid-safe|BOOLEAN|not null|
 
-##person_badges
+## person_badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |person_id|INT|not null|
 |badges|JSON|not null|
 
-##chats_record
+## chats_record
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |id|SERIAL ID|not null|
