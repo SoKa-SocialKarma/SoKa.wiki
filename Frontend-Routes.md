@@ -3,19 +3,19 @@
 <div align="center" id="front-routes">
 
 
-|FE Route|Backend API|
-|:------:|:---------:|
-|/demo|GET /users?&limit=10|
-|/signup|POST /users|
-|/login|GET /users/:id|
+|FE Route|HTTP Method|Backend API|
+|:------:|:---------:|:---------:|
+|/demo|GET|/users?&limit=10|
+|/signup|POST|/users|
+|/login|GET|/users/:id|
 ||||
-|/users/:id/location|GET /users/:id/location|
-|/users/:id/friends|GET /users/:id/friends|
-|/users/:id/karma|GET /users/:id/karma|
-|/users/:id/feed|GET /users/:id/feed|
+|/users/:id/location|GET|/users/:id/location|
+|/users/:id/friends|GET|/users/:id/friends|
+|/users/:id/karma|GET|/users/:id/karma|
+|/users/:id/feed|GET|/users/:id/feed|
 ||||
-|/users/:id/goodbye|DELETE /users|
-|/users/:id/edit|PUT /users/:id|
+|/users/:id/goodbye|DELETE|/users|
+|/users/:id/edit|PUT|/users/:id|
 
 
 
