@@ -6,7 +6,7 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 **Other apps:**
 
-**Conclusion**:
+**Conclusion:** The process of finding a reliable fitness partner is outdated, and there is no such thing as a perfect accountability partner, so  we created Social Karma.
 
 
 
@@ -29,4 +29,3 @@ Notes:
 
 **Dependency with accountability partner:** When both individuals rely on each other to reach their goals, it creates a sense of dependency. If ones partner becomes unavailable, it can create a "blame game" situation that hinders the goals, success, and relationship. 
 
-**Conclusion:** The process of finding a reliable fitness partner is outdated, and there is no such thing as a perfect accountability partner, so  we created Social Karma.
