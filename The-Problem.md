@@ -4,7 +4,7 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 **Finding a workout partner:** Typically, people have a difficult time finding a partner to exercise with. Life happens and trying find a schedule that is suitable for both parties can be tough, ultimately leading to a plateau in progress and creating a goal barrier. 
 
-finding a reliable accountability partner can be difficult due to conflicting schedules 
+
 
 
 
