@@ -12,7 +12,7 @@
 |name|TEXT|not null|
 |lastname|TEXT|not null|
 |email|VARCHAR(100)|unique|
-|username|VARCHAR(16)|not null|
+|username|VARCHAR(16)|unique|
 |pw_hsp|VARCHAR(128)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
@@ -46,6 +46,11 @@
 |data|JSON|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
+
+
+|[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
+|--|--|
+|<sub>data</sub>|<sub><li><span>&ensp;Stores a data JSON Object data:{ description, endurance, equipment} </span></li></sub>|
 
 </div>
 
