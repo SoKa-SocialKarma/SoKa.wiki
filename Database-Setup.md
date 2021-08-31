@@ -14,8 +14,11 @@
 |karma|INT|default 0|
 |badges|BOOLEAN|not null|
 
+----
+<sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
 <sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
 
++++++
 ## activities
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
