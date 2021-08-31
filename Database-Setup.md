@@ -53,7 +53,7 @@
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique|
-|name|TEXT|not null|
+|badge_name|TEXT|not null|
 |image|TEXT|not null|
 |description|JSON|not null|
 
