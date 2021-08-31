@@ -39,7 +39,7 @@
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
-|description|JSON|not null|
+|data|JSON|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
 
