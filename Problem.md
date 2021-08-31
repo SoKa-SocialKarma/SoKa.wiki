@@ -8,7 +8,7 @@ Benefits:
 3. Fun
 
 Downside of working with someone:
-1,. over reliable
+1. over reliable
 
 What we do:
 
