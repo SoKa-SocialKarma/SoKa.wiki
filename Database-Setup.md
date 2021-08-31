@@ -50,6 +50,7 @@
 |id|SERIAL ID|unique|
 |name|TEXT|not null|
 |image|TEXT|not null|
+|description|JSON|not null|
 
 </div>
 
