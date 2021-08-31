@@ -1,8 +1,6 @@
 # PSQL Database Schema
 ----
 
-<br />
-
 
 <div align="center" id="users">
 
