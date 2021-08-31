@@ -1,6 +1,6 @@
 # PSQL Database Schema
 
-<div align="center">
+<div align="center" id="users">
 
 ## users
 |Column Name|Datatype|Constrains|
@@ -17,7 +17,7 @@
 |badges|BOOLEAN|not null|
 
 
-|[<sub>name</sub>]()|[<sub>Description</sub>]()|
+|[<sub>name</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
 |<sup>pw_hsp</sup>|<sub><li><span>&ensp;Password Hashed with salt and pepper</span></li></sub>|
 |<sup>karma</sup>|<sub><li><span>&ensp;Karma stars CHECK (karma >= 0 AND karma <=5)</span></li></sub>|
