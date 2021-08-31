@@ -49,7 +49,7 @@
 ## badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL ID|unique|
+|id|SERIAL PRIMARY KEY|unique|
 |name|TEXT|not null|
 |image|TEXT|not null|
 |description|JSON|not null|
@@ -64,7 +64,7 @@
 ## meetings_record
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL ID|not null|
+|id|SERIAL PRIMARY KEY|not null|
 |date|DATE|not null|
 |time|TIMETZ|not null|
 |location|TEXT|not null|
@@ -108,7 +108,7 @@
 ## chats_record
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL ID|not null|
+|id|SERIAL PRIMARY KEY|not null|
 |p1_id|INT|not null|
 |p2_id|INT|not null|
 |start_time|TIMESTAMPTZ|not null|
