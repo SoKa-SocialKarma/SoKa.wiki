@@ -3,7 +3,7 @@
 <div align="center" id="front-routes">
 
 
-|FE Route|HTTP Method|Backend API|
+|Frontend Route|HTTP Method|Backend Endpoint|
 |:------:|:---------:|:---------:|
 |/demo|GET|/users?&limit=10|
 |/signup|POST|/users|
