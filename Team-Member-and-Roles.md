@@ -1,4 +1,4 @@
-* Scrum Master : Talia Pichardo
+* Scrum Master : Talía Pichardo
 * Technical Lead : Daniel Naranjo
 * Design Lead : Yesenia Lopez Rodriguez
 * Demo Lead : Esay Hernandez 
