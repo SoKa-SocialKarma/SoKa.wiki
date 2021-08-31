@@ -6,7 +6,7 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 **Other apps:**
 
-**Conlusion**:
+**Conclusion**:
 
 
 
