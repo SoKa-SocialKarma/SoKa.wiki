@@ -29,7 +29,7 @@
 
 <br />
 
-<div align="center" id="users">
+<div align="center" id="activities">
 
 ## activities
 |Column Name|Datatype|Constrains|
@@ -44,7 +44,7 @@
 
 <br />
 
-<div align="center" id="users">
+<div align="center" id="badges">
 
 ## badges
 |Column Name|Datatype|Constrains|
@@ -59,7 +59,7 @@
 <br />
 
 
-<div align="center" id="users">
+<div align="center" id="meetings_record">
 
 ## meetings_record
 |Column Name|Datatype|Constrains|
@@ -77,7 +77,7 @@
 <br />
 
 
-<div align="center" id="users">
+<div align="center" id="person_badges">
 
 ## person_badges
 |Column Name|Datatype|Constrains|
@@ -87,11 +87,23 @@
 
 </div>
 
+<br />
+
+
+<div align="center" id="username_friends">
+
+## username_friends
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|username|VARCHAR(16)|not null|
+|friends|JSON|not null|
+
+</div>
 
 <br />
 
 
-<div align="center" id="users">
+<div align="center" id="chats_record">
 
 ## chats_record
 |Column Name|Datatype|Constrains|
