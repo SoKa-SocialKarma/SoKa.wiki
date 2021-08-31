@@ -26,7 +26,7 @@
 
 </div>
 
-----
+
 
 <div align="center" id="users">
 
@@ -41,7 +41,7 @@
 
 </div>
 
-----
+
 
 <div align="center" id="users">
 
@@ -54,7 +54,7 @@
 
 </div>
 
-----
+
 
 
 <div align="center" id="users">
@@ -72,7 +72,7 @@
 
 </div>
 
-----
+
 
 
 <div align="center" id="users">
@@ -84,7 +84,8 @@
 |badges|JSON|not null|
 
 </div>
-----
+
+
 
 <div align="center" id="users">
 
