@@ -4,7 +4,7 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 **Finding a workout partner:** Having an accountability partner has amazing life changing benefits. According to a study from Stanford University, "social support, can produce long and lasting gains against physical inactivity." So we understand that being held accountable motivates people to accomplish their fitness goals. Nonetheless, people typically have a difficult time finding a partner to exercise with. Life happens, so trying to find a workout schedule that is suitable for both parties can be tough, ultimately leading to a plateau in progress and creating a goal barrier. 
 
-
+**Other apps:**
 
 
 
