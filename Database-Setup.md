@@ -1,6 +1,6 @@
 # PSQL Database Schema
 
-<div style="align-center">
+<div align="center">
 
 ## users
 |Column Name|Datatype|Constrains|
