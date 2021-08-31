@@ -50,7 +50,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>data</sub>|<sub><li><span>&ensp;Stores a data JSON Object {"description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
+|<sub>data</sub>|<sub><li><span>&ensp;Stores a JSON Object {"description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
 
 </div>
 
@@ -99,7 +99,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>badges</sub>|<sub><li><span>&ensp;Stores a data JSON Object {"badges": ["Spot Master", "MealPrep Sensei", "Tips G.O.A.T"], "badgesCount": [2,1,1]} </span></li></sub>|
+|<sub>badges</sub>|<sub><li><span>&ensp;Stores a JSON Object {"badges": ["Spot Master", "MealPrep Sensei", "Tips G.O.A.T"], "badgesCount": [2,1,1]} </span></li></sub>|
 </div>
 
 <br />
