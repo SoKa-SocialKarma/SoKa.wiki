@@ -11,12 +11,12 @@
 |GET|Users|SHOW|/users/:id|
 |PUT|Users|UPDATE|/users/:id|
 |DELETE|Users|DESTROY|/users|
-|GET|Feed|SHOW /users/:id/feed|
+|GET|Feed|SHOW|/users/:id/feed|
 |GET|Feed|SHOW|/users/:id/friends|
 |GET|Feed|SHOW|/users/:id/location|
 |GET|Match|SHOW|users/:id/karma|
 
-|[<sub>name</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
+|[<sub>Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
 |--|--|
 |<sup>GET feed</sup>|<sub><li><span>&ensp;Returns the matching proposal based on user interests</span></li></sub>|
 |<sup>GET friends</sup>|<sub><li><span>&ensp;Returns the user's friends</span></li></sub>|
