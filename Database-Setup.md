@@ -25,6 +25,9 @@
 </div>
 
 ----
+
+<div align="center" id="users">
+
 ## activities
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
@@ -34,6 +37,10 @@
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
 
+</div>
+----
+
+<div align="center" id="users">
 
 ## badges
 |Column Name|Datatype|Constrains|
@@ -42,6 +49,10 @@
 |name|TEXT|not null|
 |image|TEXT|not null|
 
+</div>
+----
+
+<div align="center" id="users">
 
 ## meetings_record
 |Column Name|Datatype|Constrains|
@@ -54,11 +65,21 @@
 |p2_id|INT|not null|
 |covid-safe|BOOLEAN|not null|
 
+</div>
+----
+
+<div align="center" id="users">
+
 ## person_badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |person_id|INT|not null|
 |badges|JSON|not null|
+
+</div>
+----
+
+<div align="center" id="users">
 
 ## chats_record
 |Column Name|Datatype|Constrains|
@@ -68,11 +89,5 @@
 |p2_id|INT|not null|
 |start_time|TIMESTAMPTZ|not null|
 
-
-
-
-
-
-
-
+</div>
 
