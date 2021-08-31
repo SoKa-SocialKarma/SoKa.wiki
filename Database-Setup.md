@@ -17,8 +17,8 @@
 
 |<sub>name</sub>|<sub>Description</sub>|
 |--|--|
-|<sup>pw_hsp</sup>|<li><span>&ensp;Password Hashed with salt and pepper</span></li>|
-|<sup>karma</sup>|<li><span>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</span></li>|
+|<sup>pw_hsp</sup>|<sub><li><span>&ensp;Password Hashed with salt and pepper</span></li></sub>|
+|<sup>karma</sup>|<sub><li><span>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</span></li></sub>|
 
 
 ----
