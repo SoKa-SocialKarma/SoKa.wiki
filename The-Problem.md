@@ -1,4 +1,4 @@
-### Detailing the Problem to Fix
+# Detailing the Problem to Fix
 
 Problem: People lose sight of their fitness goals because they lack motivation + accountability. Finding an accountability partner can help!
 
