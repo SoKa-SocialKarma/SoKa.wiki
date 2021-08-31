@@ -5,7 +5,7 @@
 
 |Frontend Route|HTTP Method|Backend Endpoint|
 |:------:|:---------:|:---------:|
-|/demo|GET|/users?&limit=10|
+|`/demo`|<sub>GET</sub>|<kbd>/users?&limit=10</kbd>|
 |/signup|POST|/users|
 |/login|GET|/users/:id|
 ||||
