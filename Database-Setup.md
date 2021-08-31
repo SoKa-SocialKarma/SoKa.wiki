@@ -24,6 +24,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
+|<sup>goals</sup>|<sub><li><span>&ensp;Stores the <kbd>users/:id</kbd>'s goals in JSON format</span></li></sub>|
 |<sup>pw_hsp</sup>|<sub><li><span>&ensp;Stores a hashed password <a href="https://medium.com/@berto168/salt-pepper-spice-up-your-hash-b48328caa2af">spiced</a> with salt and pepper</span></li></sub>|
 |<sup>karma</sup>|<sub><li><span>&ensp;Stores the karma stars constraint : <kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 
