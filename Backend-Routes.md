@@ -16,10 +16,10 @@
 |GET|Feed|SHOW|/users/:id/location|
 |GET|Match|SHOW|users/:id/karma|
 
-|[<sub>Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
+|[<sub>Method & Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
 |--|--|
-|<sup>GET feed</sup>|<sub><li><span>&ensp;Returns the matching proposal based on user interests</span></li></sub>|
-|<sup>GET friends</sup>|<sub><li><span>&ensp;Returns the user's friends</span></li></sub>|
-|<sup>GET location</sup>|<sub><li><span>&ensp;Returns the user's potential partners filter by location</span></li></sub>|
+|<sup>GET /users/:id/feed</sup>|<sub><li><span>&ensp;Returns the matching proposal based on user interests</span></li></sub>|
+|<sup>GET /users/:id/friends</sup>|<sub><li><span>&ensp;Returns the user's friends</span></li></sub>|
+|<sup>GET /users/:id/location</sup>|<sub><li><span>&ensp;Returns the user's potential partners filter by location</span></li></sub>|
 
 </div>
