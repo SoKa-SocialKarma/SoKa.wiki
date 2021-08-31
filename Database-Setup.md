@@ -1,7 +1,7 @@
 # PSQL Database Schema
 ----
 
-
+<kbd>
 <div align="center" id="users">
 
 ## users
@@ -26,6 +26,7 @@
 |<sup>karma</sup>|<sub><li><span>&ensp;Stores the karma stars constraint : <kbd>CHECK (karma >= 0 AND karma <=5)</kbd></span></li></sub>|
 
 </div>
+</kbd>
 
 <br />
 
