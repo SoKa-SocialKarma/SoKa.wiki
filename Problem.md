@@ -3,6 +3,9 @@ Problem: People loose sight of their fitness goals because they lack motivation 
 Benefits of having an accountability partner:
 
 Benefits:
+1. healthy competition
+2. prevent injury
+3. Fun
 
 Notes:
 
