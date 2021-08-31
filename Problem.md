@@ -1,4 +1,4 @@
-Problem: People loose sight of their fitness goals because they lack motivation + accountability. Finding an accountability partner can help!
+Problem: People lose sight of their fitness goals because they lack motivation + accountability. Finding an accountability partner can help!
 
 Having an accountability partner:
 
