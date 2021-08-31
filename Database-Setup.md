@@ -17,8 +17,8 @@
 |||
 |:-:|:-:|
 |<sup>pw_hsp</sup>|<li><span>&ensp;Password Hashed with salt and pepper</span></li>|
+|<sup>karma</sup>|<li><span>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</span></li>|
 
-<sup>karma</sup> <span>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</span>
 
 ----
 ## activities
