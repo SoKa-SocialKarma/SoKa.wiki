@@ -8,5 +8,6 @@
 |/users/:id/|GET /users/:id|
 |/users/new|POST /users|
 |/feed|GET /users/:id/looking4|
+|/feed/config|PUT /users/:id/looking4|
 |/users/:id/location|GET /users/:id/location|
 |/users/:id/karma|GET /users/:id/karma|
