@@ -1,6 +1,9 @@
 # PSQL Database Schema
 ----
 
+<br />
+
+
 <div align="center" id="users">
 
 ## users
@@ -25,7 +28,7 @@
 
 </div>
 
-
+<br />
 
 <div align="center" id="users">
 
@@ -40,7 +43,7 @@
 
 </div>
 
-
+<br />
 
 <div align="center" id="users">
 
@@ -54,7 +57,7 @@
 
 </div>
 
-
+<br />
 
 
 <div align="center" id="users">
@@ -72,7 +75,7 @@
 
 </div>
 
-
+<br />
 
 
 <div align="center" id="users">
@@ -85,6 +88,8 @@
 
 </div>
 
+
+<br />
 
 
 <div align="center" id="users">
