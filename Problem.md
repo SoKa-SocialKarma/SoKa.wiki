@@ -7,12 +7,14 @@ Benefits:
 2. prevent injury
 3. Fun
 
-Notes:
+Downside of working with someone:
+1,. over reliable
 
+What we do:
 
 1. Finding a reliable fitness partner is difficult because of difference in availability, which is why we provide same or next day with same muscle group buddy
 
-
+Notes:
 Evidence that over reliance on a partner is a problem, How other apps contribute to over reliance, how our app combats it
 
 
