@@ -70,7 +70,7 @@
 |location|TEXT|not null|
 |p1_id|INT|not null|
 |p2_id|INT|not null|
-|covid-safe|BOOLEAN|not null|
+|covid_safe|BOOLEAN|not null|
 
 </div>
 
