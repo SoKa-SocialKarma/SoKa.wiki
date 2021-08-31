@@ -2,17 +2,24 @@
 
 
 
-<div align="center" id="users">
+<div align="center" id="be-routes">
 
 |HTTP Method|Controller|Action|URL|
 |:---------:|:--------:|:----:|:-:|
-|GET|Users|SHOW|/users/:id|
-|GET|Users|SHOW|/users/:id/session|
+|GET|Users|SHOW|/users|
 |POST|Users|CREATE|/users|
-|DELETE|Users|DESTROY|/users|
+|GET|Users|SHOW|/users/:id|
 |PUT|Users|UPDATE|/users/:id|
-|POST|Find|CREATE|/users/:id/looking4|
-|GET|Find|SHOW|/users/:id_&location?|
-|GET|Find|SHOW|users/:id/karma|
+|DELETE|Users|DESTROY|/users|
+|GET|Feed|SHOW /users/:id/feed|
+|GET|Feed|SHOW|/users/:id/friends|
+|GET|Feed|SHOW|/users/:id/location|
+|GET|Match|SHOW|users/:id/karma|
+
+|[<sub>name</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
+|--|--|
+|<sup>GET feed</sup>|<sub><li><span>&ensp;Returns the matching proposal based on user interests</span></li></sub>|
+|<sup>GET friends</sup>|<sub><li><span>&ensp;Returns the user's friends</span></li></sub>|
+|<sup>GET location</sup>|<sub><li><span>&ensp;Returns the user's potential partners filter by location</span></li></sub>|
 
 </div>
