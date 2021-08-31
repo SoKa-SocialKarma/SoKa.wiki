@@ -7,17 +7,17 @@
 |name|TEXT|not null|
 |lastname|TEXT|not null|
 |email|VARCHAR(100)|unique|
-|username|TEXT|not null|
-|pw_hsp|TEXT|not null|
+|username|VARCHAR(16)|not null|
+|pw_hsp|VARCHAR(16)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |karma|INT2|default 0|
 |badges|BOOLEAN|not null|
 
 
-<sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
+<sup>pw_hsp</sup> <span><strong>&ensp;Password Hashed with salt and pepper</strong></span>
 
-<sup>karma</sup> <span><strong>Karma Stars CHECK (karma >= 0 AND karma <=5)</strong></span>
+<sup>karma</sup> <span><strong>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</strong></span>
 
 ----
 ## activities
