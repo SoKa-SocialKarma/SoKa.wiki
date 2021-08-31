@@ -1,4 +1,4 @@
-# Our app aims to help users reach their fitness goals by removing the dependency of having one specific accountability partner. The user will have quick access to possible accountability partners through Social Karma and will be able to connect with someone who has similar short-term fitness goals.
+## Our app aims to help users reach their fitness goals by removing the dependency of having one specific accountability partner. The user will have quick access to possible accountability partners through Social Karma and will be able to connect with someone who has similar short-term fitness goals.
 
 The users will have easy access to descriptions of the other user's goals(ex: Leg Day, Chest Day), availability, & preferred location (ex: gym). It will also include levels of experience to really get a sense of who you want to match with before moving forward. For instance, a user looking for someone to work out with on “leg day”, beginner-friendly, and available this Thursday will get matched with users nearby with the same goal/schedule.
 
