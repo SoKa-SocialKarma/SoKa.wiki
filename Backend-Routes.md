@@ -1,6 +1,8 @@
 # Backend Routes Table
 
-***
+
+
+<div align="center" id="users">
 
 |HTTP Method|Controller|Action|URL|
 |:---------:|:--------:|:----:|:-:|
@@ -12,3 +14,5 @@
 |POST|Find|CREATE|/users/:id/looking4|
 |GET|Find|SHOW|/users/:id_&location?|
 |GET|Find|SHOW|users/:id/karma|
+
+</div>
