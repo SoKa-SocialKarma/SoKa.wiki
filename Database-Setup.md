@@ -50,7 +50,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>data</sub>|<sub><li><span>&ensp;Stores a data JSON Object {"name": "Cycling Distance", "description": "Cycling, also called bicycling or biking, is the use of bicycles for transport, recreation, exercise or sport. People engaged in cycling are referred to as cyclists, bicyclists, or bikers.", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
+|<sub>data</sub>|<sub><li><span>&ensp;Stores a data JSON Object {"name": "Cycling Distance", "description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
 
 </div>
 
