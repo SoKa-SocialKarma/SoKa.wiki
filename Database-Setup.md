@@ -1,4 +1,4 @@
-# PSQL Database Schema
+# Soka - PSQL Database Schema
 ----
 
 
