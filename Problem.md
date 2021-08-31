@@ -18,7 +18,7 @@ What we do:
 Notes:
 1. Evidence that over reliance on a partner is a problem, How other apps contribute to over reliance, how our app combats it
 2. How do we differ in general?
-3. Benenefits of us providing "short term partner"
+3. Benefits of us providing "short term partner"
 
 
 
