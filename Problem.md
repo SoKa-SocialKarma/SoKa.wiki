@@ -1,7 +1,7 @@
-#Finding a reliable fitness partner has always been a hassle. Individuals fail to reach their fitness goals due to lack of time and accountability!
+Finding a reliable fitness partner has always been a hassle. Individuals fail to reach their fitness goals due to lack of time and accountability!
 
 **Long term accountability Partner:** Having an accountability partner has amazing life changing benefits but if not done right, it also has some downsides.People look for accountability partners when hoping to reach a common goal. It is usually someone you trust, such as a family, friend or a random in a fitness buddy apps. However, Life happens and trying find a schedule that works out for both individuals can be tough. It can ultimately lead to a plateau in progress and create a goal barrier. 
 
 **Dependency with accountability partner:** When both individuals rely on each other to reach their goals, it creates a sense of dependency. If ones partner becomes unavailable, it can create a "blame game" situation that hinders the goals success and relationship. 
 
-#**Conclusion:** The process of finding a reliable fitness partner is outdated, and there is no such thing as a perfect accountability partner, so  we created Social Karma.
+**Conclusion:** The process of finding a reliable fitness partner is outdated, and there is no such thing as a perfect accountability partner, so  we created Social Karma.
