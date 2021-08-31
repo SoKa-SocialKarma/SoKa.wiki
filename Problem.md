@@ -9,6 +9,7 @@ Benefits:
 
 Downside:
 1. over reliability
+2. Schedule
 
 What we do:
 
