@@ -6,16 +6,16 @@
 |Frontend Route|HTTP Method|Backend Endpoint|
 |:------:|:---------:|:---------:|
 |`/demo`|<sub>GET</sub>|<kbd>/users?&limit=10</kbd>|
-|/signup|POST|/users|
-|/login|GET|/users/:id|
+|`/signup`|<sub>POST</sub>|<kbd>/users</kbd>|
+|`/login`|<sub>GET</sub>|<kbd>/users/:id</kbd>|
 ||||
-|/users/:id/location|GET|/users/:id/location|
-|/users/:id/friends|GET|/users/:id/friends|
-|/users/:id/karma|GET|/users/:id/karma|
-|/users/:id/feed|GET|/users/:id/feed|
+|`/users/:id`/location|<sub>GET</sub>|<kbd>/users/:id/location</kbd>|
+|`/users/:id`/friends|<sub>GET</sub>|<kbd>/users/:id/friends</kbd>|
+|`/users/:id`/karma|<sub>GET</sub>|<kbd>/users/:id/karma</kbd>|
+|`/users/:id`/feed|<sub>GET</sub>|<kbd>/users/:id/feed</kbd>|
 ||||
-|/users/:id/goodbye|DELETE|/users|
-|/users/:id/edit|PUT|/users/:id|
+|/`users/:id/goodbye`|<sub>DELETE</sub>|<kbd>/users</kbd>|
+|`/users/:id/edit`|<sub>PUT</sub>|<kbd>/users/:id</kbd>|
 
 
 
