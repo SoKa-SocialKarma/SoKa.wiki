@@ -3,7 +3,7 @@
 ### As a user: 
 1. I want to preview the app before creating an account (Limit to 10 user views until user account is required to see more)
 2. I want the ability to create a personal user account to connect with other users
-3. I want to see a feed that shows a list of suggested users to connect/message with
+3. I want to see a feed that shows a list of suggested (matched) users to connect/message with
 4. I want to adjust (add/update/delete) preferences for my feed
 
 ### When I click on another user's profile:
