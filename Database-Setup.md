@@ -23,7 +23,7 @@
 |[<sub>name</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
 |<sup>pw_hsp</sup>|<sub><li><span>&ensp;Password <a href="https://medium.com/@berto168/salt-pepper-spice-up-your-hash-b48328caa2af">spiced</a> with salt and pepper</span></li></sub>|
-|<sup>karma</sup>|<sub><li><span>&ensp;Karma stars CHECK (karma >= 0 AND karma <=5)</span></li></sub>|
+|<sup>karma</sup>|<sub><li><span>&ensp;Karma stars <kbd>CHECK (karma >= 0 AND karma <=5)</kbd></span></li></sub>|
 
 </div>
 
