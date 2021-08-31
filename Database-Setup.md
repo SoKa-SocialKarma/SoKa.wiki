@@ -15,9 +15,9 @@
 |badges|BOOLEAN|not null|
 
 
-<sup>pw_hsp</sup> <span><strong>&ensp;Password Hashed with salt and pepper</strong></span>
+<sup>pw_hsp</sup> <span>&ensp;Password Hashed with salt and pepper</span>
 
-<sup>karma</sup> <span><strong>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</strong></span>
+<sup>karma</sup> <span>&ensp;Karma Stars CHECK (karma >= 0 AND karma <=5)</span>
 
 ----
 ## activities
