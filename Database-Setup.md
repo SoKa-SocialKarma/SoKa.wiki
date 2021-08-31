@@ -115,7 +115,7 @@
 ## chats_record
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL PRIMARY KEY|not null|
+|id|SERIAL PRIMARY KEY|unique not null|
 |p1_id|INT|not null|
 |p2_id|INT|not null|
 |start_time|TIMESTAMPTZ|not null|
