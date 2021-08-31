@@ -15,6 +15,7 @@
 |pw_hsp|VARCHAR(128)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
+|interests|JSON|not null|
 |karma|INT2|default 0|
 |badges|BOOLEAN|not null|
 
