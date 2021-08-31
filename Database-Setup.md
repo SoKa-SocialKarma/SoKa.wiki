@@ -17,6 +17,7 @@
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |interests|JSON|not null|
+|goals|JSON|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|not null|
 
