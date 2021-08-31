@@ -8,7 +8,7 @@
 
 ### When I click on another user's profile:
 5. I want to see a live map with the distance displayed  
-6. I want to see other users' karma stars count
+6. I want to see other users' karma star rating and badges
 7. I want to request/confirm a match
 8. I want to rate the users that I work out with on the karma stars system
 
