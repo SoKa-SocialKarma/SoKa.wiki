@@ -11,7 +11,7 @@ Downside:
 1. over reliability
 2. Schedule
 
-What we do:
+What we do: (ignore this, this is part of solution)
 
 1. Finding a reliable fitness partner is difficult because of difference in availability, which is why we provide same or next day with same muscle group buddy
 
