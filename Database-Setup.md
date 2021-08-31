@@ -3,7 +3,7 @@
 ## users
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL ID|unique not null|
+|id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
 |lastname|TEXT|not null|
 |email|VARCHAR(100)|unique|
@@ -11,22 +11,22 @@
 |pw_hsp|TEXT|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
-|karma|INT|default 0|
+|karma|INT2|default 0|
 |badges|BOOLEAN|not null|
 
-----
-<sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
-<sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
 
-+++++
+<sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
+<sup>karma</sup> <span><strong>Karma Stars CHECK(karma >= 0 AND karma <=5)</strong></span>
+
+----
 ## activities
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|id|SERIAL ID|unique not null|
+|id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
 |description|TEXT|not null|
 |is_outdoor|BOOLEAN|not null|
-|pair_friendly|BOOLEAN|not null|
+|pairable|BOOLEAN|not null|
 
 
 ## badges
