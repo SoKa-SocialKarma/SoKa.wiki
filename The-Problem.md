@@ -9,7 +9,6 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 
 
-
 Downside:
 1. over reliability
 
@@ -22,10 +21,6 @@ Notes:
 3. Benefits of us providing "short term partner"
 
 
-What we do: (ignore this, this is part of solution)
-
-1. Finding a reliable fitness partner is difficult because of difference in availability, which is why we provide same or next day with same muscle group buddy
-2.Finding an accountability partner can help!
 
 
 **Long term accountability Partner:**  People look for accountability partners when hoping to reach a common goal. It is usually someone you trust, such as a family member, friend, or a random person in a fitness buddy app. However, 
