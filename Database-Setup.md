@@ -16,6 +16,7 @@
 
 
 <sup>pw_hsp</sup> <span><strong>Password Hashed with salt and pepper</strong></span>
+
 <sup>karma</sup> <span><strong>Karma Stars CHECK(karma >= 0 AND karma <=5)</strong></span>
 
 ----
