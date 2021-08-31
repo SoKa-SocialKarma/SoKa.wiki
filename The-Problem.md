@@ -4,10 +4,7 @@ Two common reasons as to why people lose sight of their fitness goals are lack m
 
 Having an accountability partner:
 
-Benefits:
-1. healthy competition
-2. prevent injury
-3. Fun
+
 
 Downside:
 1. over reliability
@@ -26,12 +23,6 @@ Notes:
 
 
 
-
-
-
-
-
-Finding a reliable fitness partner has always been a hassle. Individuals fail to reach their fitness goals due to lack of time and accountability!
 
 **Long term accountability Partner:** Having an accountability partner has amazing life changing benefits but if not done right, it also has some downsides. People look for accountability partners when hoping to reach a common goal. It is usually someone you trust, such as a family member, friend, or a random person in a fitness buddy app. However, life happens and trying find a schedule that works for both individuals can be tough, ultimately leading to a plateau in progress and creating a goal barrier. 
 
