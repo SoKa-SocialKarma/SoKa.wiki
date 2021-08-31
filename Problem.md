@@ -7,7 +7,7 @@ Benefits:
 Notes:
 
 
-1. Finding a reliable fitness partner is difficult because of difference in availability 
+1. Finding a reliable fitness partner is difficult because of difference in availability, which is why we provide same or next day with same muscle group buddy
 
 
 Evidence that over reliance on a partner is a problem, How other apps contribute to over reliance, how our app combats it
