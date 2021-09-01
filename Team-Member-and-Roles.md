@@ -1,6 +1,11 @@
-# - Scrum Master : 
+# Social Karma
+
+## Scrum Master  
     - <a href="https://github.com/Tpichardo">Talía Pichardo</a>
-* Technical Lead : <a href="https://github.com/PompaDonpa">Daniel Naranjo</a>
+
+## Technical Lead
+    - <a href="https://github.com/PompaDonpa">Daniel Naranjo</a>
+
 * Design Lead : <a href="https://github.com/ylopez25">Yesenia Lopez Rodriguez</a>
 * Demo Lead : <a href="https://github.com/esayh">Esay Hernandez</a>
 * Note taker/External Communicator: <a href="https://github.com/sbweins">Sarah Weinstein</a>
