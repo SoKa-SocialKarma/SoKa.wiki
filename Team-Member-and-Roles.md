@@ -1,6 +1,5 @@
 
-## Scrum Master
-<div align="center"><a href="https://github.com/Tpichardo">Talía Pichardo</a></div>
+<div align="center"><h2>Scrum Master</h2>&emsp;&emsp;&emsp;<a href="https://github.com/Tpichardo">Talía Pichardo</a></div>
 
 ## Technical Lead
 
