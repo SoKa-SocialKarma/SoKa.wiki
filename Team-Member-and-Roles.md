@@ -1,5 +1,5 @@
-* Scrum Master : Talía Pichardo
-* Technical Lead : Daniel Naranjo
-* Design Lead : Yesenia Lopez Rodriguez
-* Demo Lead : Esay Hernandez 
-* Note taker/External Communicator: Sarah Weinstein 
+* Scrum Master : [Talía Pichardo]("https://github.com/Tpichardo")
+* Technical Lead : [Daniel Naranjo]("https://github.com/PompaDonpa")
+* Design Lead : [Yesenia Lopez Rodriguez]("https://github.com/ylopez25")
+* Demo Lead : [Esay Hernandez]("https://github.com/esayh") 
+* Note taker/External Communicator: [Sarah Weinstein]("https://github.com/sbweins") 
