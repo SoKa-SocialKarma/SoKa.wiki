@@ -1,4 +1,4 @@
-## * Scrum Master  
+* Scrum Master  
 
 ###  <div align="center"><a href="https://github.com/Tpichardo">Talía Pichardo</a></div>
 
