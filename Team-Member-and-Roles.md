@@ -7,4 +7,4 @@
 
 <li>Demo Lead &emsp;&emsp;&emsp;:&emsp;<a href="https://github.com/esayh">Esay Hernandez</a></li>
 
-<li>Note taker/External Communicator : <a href="https://github.com/sbweins">Sarah Weinstein</a></li>
+<li>Note taker/Communicator : <a href="https://github.com/sbweins">Sarah Weinstein</a></li>
