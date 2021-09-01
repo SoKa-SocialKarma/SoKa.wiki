@@ -16,9 +16,9 @@
 |pw_hsp|VARCHAR(128)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
-|interests|JSON|not null|
-|requests|JSON|not null|
-|goals|JSON|not null|
+|interests|JSONB|not null|
+|requests|JSONB|not null|
+|goals|JSONB|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|not null|
 
@@ -43,7 +43,7 @@
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
-|data|JSON|not null|
+|data|JSONB|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
 
@@ -64,7 +64,7 @@
 |id|SERIAL PRIMARY KEY|unique|
 |badge_name|TEXT|not null|
 |image|TEXT|not null|
-|description|JSON|not null|
+|description|JSONB|not null|
 
 </div>
 
@@ -95,7 +95,7 @@
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |person_id|INT|not null|
-|badges|JSON|not null|
+|badges|JSONB|not null|
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
@@ -111,7 +111,7 @@
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
 |username|VARCHAR(16)|not null|
-|friends|JSON|not null|
+|friends|JSONB|not null|
 
 </div>
 
@@ -128,7 +128,7 @@
 |p2_id|INT|not null|
 |start_time|TIMESTAMPTZ|not null|
 |end_time|TIMESTAMPZ|not null|
-|convo_encrypted|JSON|not null|
+|convo_encrypted|JSONB|not null|
 
 </div>
 
