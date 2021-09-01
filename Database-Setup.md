@@ -16,6 +16,7 @@
 |pw_hsp|VARCHAR(64)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
+|image|TEXT|not null|
 |interests|JSONB|not null|
 |requests|JSONB|not null|
 |goals|JSONB|not null|
