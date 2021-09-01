@@ -6,6 +6,5 @@ Three common reasons why people lose sight of their fitness goals are lack of mo
 
 **Other apps:** There are a few apps that can help you find a workout partner. Engifit, like SoKa, connects you with other nearby users, but the benefit comes at a premium. Without the benefit of one-on-one assistance, WeightLoss Buddy connects you to a community of people who share your fitness goals and interests.
 
-**Conclusion:** A solution to finding a reliable, nearby partner with similar short-term goals doesn't exist, so we created Social Karma to help you reach your fitness goals and make the process simple and easy.
-
+**Conclusion:** Finding a reliable, nearby partner with similar short-term goals doesn't exist.
 
