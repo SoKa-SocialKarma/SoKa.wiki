@@ -68,23 +68,6 @@
 
 </div>
 
-<br />
-
-
-<div align="center" id="meetings_record">
-
-## meetings_record
-|Column Name|Datatype|Constrains|
-|:---------:|:------:|:--------:|
-|id|SERIAL PRIMARY KEY|not null|
-|date|DATE|not null|
-|time|TIMETZ|not null|
-|location|TEXT|not null|
-|p1_id|INT|not null|
-|p2_id|INT|not null|
-|covid_safe|BOOLEAN|not null|
-
-</div>
 
 <br />
 
@@ -129,6 +112,24 @@
 |start_time|TIMESTAMPTZ|not null|
 |end_time|TIMESTAMPZ|not null|
 |convo_encrypted|JSONB|not null|
+
+</div>
+
+<br />
+
+
+<div align="center" id="meetings_record">
+
+## meetings_record
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|id|SERIAL PRIMARY KEY|not null|
+|date|DATE|not null|
+|time|TIMETZ|not null|
+|location|TEXT|not null|
+|p1_id|INT|not null|
+|p2_id|INT|not null|
+|covid_safe|BOOLEAN|not null|
 
 </div>
 
