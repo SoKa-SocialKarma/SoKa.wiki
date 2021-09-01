@@ -21,3 +21,5 @@ A system where the user can select a number of stars based on their level of mot
 
 ### Karma Badges System
 A system where users will be awarded badges based on their performance and participation in the activity. After users complete their activity they will have an option to choose from badges below:
+
+(List of and photos of badges will be added here)
