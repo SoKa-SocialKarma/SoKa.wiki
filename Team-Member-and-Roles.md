@@ -1,4 +1,4 @@
-# * Scrum Master : 
+# - Scrum Master : 
     - <a href="https://github.com/Tpichardo">Talía Pichardo</a>
 * Technical Lead : <a href="https://github.com/PompaDonpa">Daniel Naranjo</a>
 * Design Lead : <a href="https://github.com/ylopez25">Yesenia Lopez Rodriguez</a>
