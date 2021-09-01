@@ -4,14 +4,14 @@
 
 ## Technical Lead
 
-### - <a href="https://github.com/PompaDonpa">Daniel Naranjo</a>
+### <div align="center"><a href="https://github.com/PompaDonpa">Daniel Naranjo</a></div>
 
 ## Design Lead
 
-### - <a href="https://github.com/ylopez25">Yesenia Lopez Rodriguez</a>
+### <div align="center"><a href="https://github.com/ylopez25">Yesenia Lopez Rodriguez</a></div>
 
 ## Demo Lead
-### - <a href="https://github.com/esayh">Esay Hernandez</a>
+### <div align="center"><a href="https://github.com/esayh">Esay Hernandez</a></div>
 
 ## Note taker/External Communicator
-### - <a href="https://github.com/sbweins">Sarah Weinstein</a>
+### <div align="center"><a href="https://github.com/sbweins">Sarah Weinstein</a></div>
