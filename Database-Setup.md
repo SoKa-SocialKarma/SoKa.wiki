@@ -13,7 +13,7 @@
 |lastname|TEXT|not null|
 |email|VARCHAR(100)|unique|
 |username|VARCHAR(16)|unique|
-|pw_hsp|VARCHAR(128)|not null|
+|pw_hsp|VARCHAR(32)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |interests|JSONB|not null|
@@ -27,7 +27,7 @@
 |--|--|
 |<sub>requests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
-|<sub>pw_hsp</sub>|<sub><li><span>&ensp;Stores a hashed password <a href="https://medium.com/@berto168/salt-pepper-spice-up-your-hash-b48328caa2af">spiced</a> with salt and pepper</span></li></sub>|
+|<sub>pw_hsp</sub>|<sub><li><span>&ensp;Stores a hashed password <a href="https://medium.com/@berto168/salt-pepper-spice-up-your-hash-b48328caa2af">spiced</a> with salt and pepper using [Argon2]("https://github.com/P-H-C/phc-winner-argon2")[-Browser]("https://github.com/antelle/argon2-browser")</span></li></sub>|
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 
 
