@@ -18,7 +18,7 @@
 |gender|TEXT|not null|
 |image|TEXT|not null|
 |radius|INT|not null|
-|experience|JSON|not null|
+|experience|JSONB|not null|
 |availability|JSONB|not null|
 |interests|JSONB|not null|
 |requests|JSONB|not null|
