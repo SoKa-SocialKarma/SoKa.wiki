@@ -17,12 +17,12 @@
 |location|TEXT|not null|
 |gender|TEXT|not null|
 |image|TEXT|not null|
-|radius|INT|not null|
 |experience|JSONB|not null|
 |availability|JSONB|not null|
 |interests|JSONB|not null|
 |requests|JSONB|not null|
 |goals|JSONB|not null|
+|radius|INT|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|not null|
 
