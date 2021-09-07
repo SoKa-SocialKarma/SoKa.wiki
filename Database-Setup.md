@@ -21,6 +21,7 @@
 |radius|INT|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|default false|
+|pending_review|JSONB||
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
