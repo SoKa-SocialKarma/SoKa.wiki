@@ -21,14 +21,16 @@
 |radius|INT|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|default false|
-|pending_review|JSONB||
+|pending|JSONB||
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
 |<sub>requests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
+|<sub>pending</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make in JSON format</span></li></sub>|
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
+
 
 
 </div>
