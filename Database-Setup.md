@@ -11,16 +11,16 @@
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
 |lastname|TEXT|not null|
-|username|VARCHAR(16)|unique|
+|username|VARCHAR(16)|unique not null|
 |location|TEXT|not null|
-|gender|TEXT|not null|
-|experience|JSONB|not null|
+|gender|TEXT||
+|experience|JSONB||
 |availability|JSONB|not null|
-|requests|JSONB|not null|
+|requests|JSONB||
 |goals|JSONB|not null|
 |radius|INT|not null|
 |karma|INT2|default 5|
-|badges|BOOLEAN|not null|
+|badges|BOOLEAN|default false|
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
