@@ -20,7 +20,7 @@
 |[<sub>Method & Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
 |--|--|
 |<sup>GET `/users/:id/karma`</sup>|<sub><li><span>&ensp;Returns the current Karma of <kbd>users/:id</kbd> using a data visualization chart </span></li></sub>|
-|<sup>GET `/users/:id/feed`</sup>|<sub><li><span>&ensp;Returns the matching proposal based on <kbd>users/:id</kbd>'s input</span></li></sub>|
+|<sup>GET `/users/:id/feed`</sup>|<sub><li><span>&ensp;Returns the matching proposal based on <kbd>users/:id</kbd>'s questionary input</span></li></sub>|
 |<sup>GET `/users/:id/feed/friends`</sup>|<sub><li><span>&ensp;Returns the <kbd>users/:id</kbd>'s friends</span></li></sub>|
 |<sup>GET `/users/:id/feed/location`</sup>|<sub><li><span>&ensp;Returns the <kbd>users/:id</kbd>'s potential partners filtered by location</span></li></sub>|
 
