@@ -71,12 +71,12 @@
 <br />
 
 
-<div align="center" id="person_badges">
+<div align="center" id="username_badges">
 
-## person_badges
+## username_badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|person_id|INT|not null|
+|username|INT|not null|
 |badges|JSONB|not null|
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
