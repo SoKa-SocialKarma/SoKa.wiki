@@ -99,6 +99,22 @@
 |username|VARCHAR(16)|not null|
 |friends|JSONB|not null|
 
+|[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
+|--|--|
+|<sub>matches</sub>|<sub><li><span>&ensp;Stores a JSON Object {"matches": ["${username}", "${username}","${username}"], "pending": [true,false,false]} </span></li></sub>|
+
+</div>
+
+<br />
+
+<div align="center" id="username_matches">
+
+## username_matches
+|Column Name|Datatype|Constrains|
+|:---------:|:------:|:--------:|
+|username|VARCHAR(16)|not null|
+|matches|JSONB|not null|
+
 </div>
 
 <br />
