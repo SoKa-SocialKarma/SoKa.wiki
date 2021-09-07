@@ -13,8 +13,13 @@
 |PUT|Users|UPDATE|/users/:id|
 |DELETE|Users|DESTROY|/users|
 |GET|Feed|SHOW|/users/:id/feed|
-|GET|Feed|SHOW|/users/:id/feed/friends|
+|GET|Feed|SHOW|/users/:id/feed/availability|
 |GET|Feed|SHOW|/users/:id/feed/location|
+|GET|Feed|SHOW|/users/:id/feed/radius|
+|GET|Feed|SHOW|/users/:id/feed/goals|
+|GET|Feed|SHOW|/users/:id/feed/friends|
+|GET|Feed|SHOW|/users/:id/feed/matches|
+
 
 
 |[<sub>Method & Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
