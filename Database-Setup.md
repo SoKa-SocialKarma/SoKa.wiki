@@ -11,15 +11,11 @@
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
 |lastname|TEXT|not null|
-|email|VARCHAR(100)|unique|
 |username|VARCHAR(16)|unique|
-|pw_hsp|VARCHAR(64)|not null|
 |location|TEXT|not null|
 |gender|TEXT|not null|
-|image|TEXT|not null|
 |experience|JSONB|not null|
 |availability|JSONB|not null|
-|interests|JSONB|not null|
 |requests|JSONB|not null|
 |goals|JSONB|not null|
 |radius|INT|not null|
