@@ -46,14 +46,14 @@
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
-|data|JSONB|not null|
+|details|JSONB|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>data</sub>|<sub><li><span>&ensp;Stores a JSON Object {"description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
+|<sub>details</sub>|<sub><li><span>&ensp;Stores a JSON Object {"description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
 
 </div>
 
