@@ -55,7 +55,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>details</sub>|<sub><li><span>&ensp;Stores a JSON Object {"description": "...", "endurance": 9.63, "equipment": "Bicycle"} </span></li></sub>|
+|<sub>details</sub>|<sub><li><span>&ensp;Stores a JSON Object {"endurance": 9.63} </span></li></sub>|
 
 </div>
 
