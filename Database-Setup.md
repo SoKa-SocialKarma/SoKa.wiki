@@ -115,7 +115,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>matches</sub>|<sub><li><span>&ensp;Stores a JSON Object {"matches": ["${username}", "${username}","${username}"], "pendingReview": [true,false,false]} </span></li></sub>|
+|<sub>matches</sub>|<sub><li><span>&ensp;Stores a JSON Object {"pendingReview":true,"reviewing":"${username}"}</span></li></sub>|
 
 </div>
 
