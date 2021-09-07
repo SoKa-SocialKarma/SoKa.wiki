@@ -14,22 +14,23 @@
 |username|VARCHAR(16)|unique not null|
 |location|TEXT|not null|
 |gender|TEXT||
-|experience|JSONB||
-|availability|JSONB|not null|
-|matchRequests|JSONB||
-|goals|JSONB|not null|
-|pendingReview|JSONB||
 |radius|INT|not null|
 |karma|INT2|default 5|
 |badges|BOOLEAN|default false|
+|goals|JSONB|not null|
+|experience|JSONB||
+|availability|JSONB|not null|
+|matchRequests|JSONB||
+|pendingReview|JSONB||
+
 
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
-|<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
+|<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
+|<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
 |<sub>pendingReview</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make in JSON format</span></li></sub>|
 |<sub>&ensp;</sub>|<sub><li><span>&ensp;pending JSON : {"pending":"true","reviewing":"${username}"}</span></li></sub>|
 
