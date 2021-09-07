@@ -29,6 +29,7 @@
 |<sub>requests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
 |<sub>pending</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make in JSON format</span></li></sub>|
+|<sub></sub>|<sub><li><span>&ensp;pending JSON : {"pending":"true","reviewing":"${username}"}</span></li></sub>|
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 
 
