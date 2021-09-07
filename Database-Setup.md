@@ -48,9 +48,9 @@
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique not null|
 |name|TEXT|not null|
-|details|JSONB|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
+|details|JSONB|not null|
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
