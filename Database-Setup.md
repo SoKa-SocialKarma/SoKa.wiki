@@ -94,7 +94,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>badges</sub>|<sub><li><span>&ensp;Stores a JSON Object {"badges":["Great Motivator", "Spot On", "Mobility Master"]} </span></li></sub>|
+|<sub>badges</sub>|<sub><li><span>&ensp;{"badges":["Great Motivator", "Spot On", "Mobility Master"]}</span></li></sub>|
 </div>
 
 <br />
@@ -111,7 +111,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>friends</sub>|<sub><li><span>&ensp;Stores the user's friends <kbd>ids<./kbd> in a JSON Object {"friends":[1,2,4,6,7,13]} </span></li></sub>|
+|<sub>friends</sub>|<sub><li><span>&ensp;Stores the user's friends <kbd>ids</kbd> in a JSON Object {"friends":[1,2,4,6,7,13]} </span></li></sub>|
 </div>
 
 <br />
