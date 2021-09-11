@@ -34,7 +34,7 @@
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
 |<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the pending match requests from other users</span></li></sub>|
 |<sub>pendingReview</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make in <kbd>JSON pendingReview </kbd></span></li></sub>|
-|<sub>&ensp;</sub>|<sub><li><span>&ensp;<img src="https://img.shields.io/badge/JSON-pendingReview-blue" /> <sup><h3>: {"pending":true,"reviewing":{"id":<kbd>id</kbd>,"username":<kbd>username</kbd>}}</h3></sup></span></li></sub>|
+|<sub>&ensp;</sub>|<sub><li><span>&ensp;<img src="https://img.shields.io/badge/JSON-pendingReview-blue" /> <sup><h4>: {"pending":true,"reviewing":{"id":<kbd>id</kbd>,"username":<kbd>username</kbd>}}</h4></sup></span></li></sub>|
 
 
 
