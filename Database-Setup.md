@@ -117,9 +117,11 @@
 <br />
 
 <hr />
-<div align="center" id="activities">
-<h2>Soka v2 Goals</h2>
+<div align="center" id="sokav2">
+<h1>Soka v2 Goals</h1>
 </div>
+<br />
+
 <div align="center" id="chats_record">
 
 ## chats_record
