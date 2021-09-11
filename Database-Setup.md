@@ -29,8 +29,8 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>radius</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;radius ※ constraint :&ensp;<kbd>CHECK (radius >= 0 AND radius <=30)</kbd></span></li></sub>|
-|<sub>karma</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;karma stars ※ constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
+|<sub>radius</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;radius, constraint :&ensp;<kbd>CHECK (radius >= 0 AND radius <=30)</kbd></span></li></sub>|
+|<sub>karma</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;karma stars, constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 |<sub>image</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp; stored image data in <kbd>JSON image </kbd></span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in <kbd>JSON goals </kbd></span></li></sub>|
 |<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending match requests from other users in <kbd>JSON matchRequests </kbd></span></li></sub>|
