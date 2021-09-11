@@ -14,8 +14,9 @@
 |username|VARCHAR(16)|unique not null|
 |location|TEXT|not null|
 |gender|TEXT||
-|radius|INT|not null|
+|radius|INT|defaul 5|
 |karma|INT2|default 5|
+|image|JSONB||
 |badges|BOOLEAN|default false|
 |goals|JSONB|not null|
 |experience|JSONB||
@@ -28,6 +29,7 @@
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
+|<sub>radius</sub>|<sub><li><span>&ensp;Stores the user's radius constraint :&ensp;<kbd>CHECK (radius >= 0 AND radius <=30)</kbd></span></li></sub>|
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
 |<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the pending friend/match requests from other users</span></li></sub>|
