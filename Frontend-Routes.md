@@ -20,4 +20,8 @@
 
 
 
+|[<sub>Method & Endpoint</sub>](#be-routes)|[<sub>Description</sub>](#be-routes)|
+|--|--|
+|<sup>GET `/users/:id/karma`</sup>|<sub><li><span>&ensp;Returns the current Karma of <kbd>users/:id</kbd> using a data visualization chart </span></li></sub>|
+
 </div>
