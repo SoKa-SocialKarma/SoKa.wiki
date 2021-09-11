@@ -56,12 +56,12 @@
 |name|TEXT|not null|
 |is_outdoor|BOOLEAN|not null|
 |pairable|BOOLEAN|not null|
-|details|JSONB|not null|
+|goals|JSONB|not null|
 
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>details</sub>|<sub><li><span>&ensp;Stores a JSON Object {"endurance": 9.63} </span></li></sub>|
+|<sub><img src="https://img.shields.io/badge/JSON-goals-blue" /></sub>|<sub><li><span>&ensp;{"goals":<kbd>["Chest","legs","Back", "Arms & Shoulders","Abs","HIIT Cardio","LITT Cardio"]</kbd>}}</span></li></sub>|
 
 </div>
 
@@ -74,8 +74,8 @@
 |:---------:|:------:|:--------:|
 |id|SERIAL PRIMARY KEY|unique|
 |badge_name|TEXT|not null|
-|image|TEXT|not null|
-|description|JSONB|not null|
+|image|JSON|not null|
+|info|JSONB|not null|
 
 </div>
 
@@ -88,12 +88,13 @@
 ## username_badges
 |Column Name|Datatype|Constrains|
 |:---------:|:------:|:--------:|
-|username|INT|not null|
+|id|INT|REFERENCES users (id)|
+|username|TEXT|not null|
 |badges|JSONB|not null|
 
 |[<sub>Column</sub>](#users)|[<sub>Description</sub>](#users)|
 |--|--|
-|<sub>badges</sub>|<sub><li><span>&ensp;Stores a JSON Object {"badges": ["Spot Master", "MealPrep Sensei", "Tips G.O.A.T"], "badgesCount": [2,1,1]} </span></li></sub>|
+|<sub>badges</sub>|<sub><li><span>&ensp;Stores a JSON Object {"badges": ["Great Motivator", "Spot On", "Mobility Master"]} </span></li></sub>|
 </div>
 
 <br />
