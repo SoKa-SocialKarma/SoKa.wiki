@@ -33,7 +33,7 @@
 |<sub>karma</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;karma stars constraint :&ensp;<kbd>CHECK (karma >= 1 AND karma <=5)</kbd></span></li></sub>|
 |<sub>goals</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;goals in JSON format</span></li></sub>|
 |<sub>matchRequests</sub>|<sub><li><span>&ensp;Stores the pending match requests from other users</span></li></sub>|
-|<sub>pendingReview</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make [ JSON pendingReview ]</span></li></sub>|
+|<sub>pendingReview</sub>|<sub><li><span>&ensp;Stores the&ensp;<kbd>users/:id</kbd>'s&ensp;pending reviews to make in <kbd>JSON pendingReview </kbd></span></li></sub>|
 |<sub>&ensp;</sub>|<sub><li><span>&ensp;JSON pendingReview : {"pending":true,"reviewing":{"id":<kbd>id</kbd>,"username":<kbd>username</kbd>}}</span></li></sub>|
 
 
