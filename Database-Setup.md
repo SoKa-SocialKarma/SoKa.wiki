@@ -118,7 +118,7 @@
 
 <hr />
 <div align="center" id="sokav2">
-<h1>Soka v2 Goals</h1>
+<h1>Soka - v2 Goals</h1>
 </div>
 <br />
 
