@@ -116,7 +116,8 @@
 
 <br />
 
-
+<hr />
+<h2>Soka v2.0.0 Goals</>
 
 <div align="center" id="chats_record">
 
