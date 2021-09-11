@@ -15,7 +15,7 @@
 |location|TEXT|not null|
 |gender|TEXT||
 |radius|INT|defaul 5|
-|karma|INT2|default 5|
+|karma|DECIMAL|default 5|
 |image|JSONB||
 |badges|BOOLEAN|default false|
 |goals|JSONB|not null|
