@@ -13,8 +13,8 @@
 |`/users/:id/edit`|<sub>PUT</sub>|<kbd>/users/:id</kbd>|
 |`/users/:id/delete`|<sub>DELETE</sub>|<kbd>/users/:id</kbd>|
 ||||
-|`/users/:id/friends`|<sub>GET</sub>|<kbd>/users/:id/feed/friends</kbd>|
-|`/users/:id/radius`|<sub>GET</sub>|<kbd>/users/:id/feed/location</kbd>|
+|`/users/:id/feed/friends`|<sub>GET</sub>|<kbd>/users/:id/feed/friends</kbd>|
+|`/users/:id//feed/radius`|<sub>GET</sub>|<kbd>/users/:id/feed/radius</kbd>|
 |`/users/:id/feed`|<sub>GET</sub>|<kbd>/users/:id/feed</kbd>|
 
 
